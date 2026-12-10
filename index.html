@@ -5251,6 +5251,7 @@ async function exportSuccessionPDF(){
   for(var p=1;p<=totalPages;p++){
     doc.setPage(p);
     sf(false,7,[150,150,150]);
+    doc.text('N° TVA IC : FR52 918 901 836 - SIREN : 918 901 836 - www.parcsencheres.com',MG+CW/2,290,{align:'center'});
     doc.text('Page '+p+' / '+totalPages,MG+CW,290,{align:'right'});
   }
 
